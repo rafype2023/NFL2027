@@ -238,7 +238,7 @@ export default function AdminPage() {
             Panel Admin • Perez Playoff NFL
           </h1>
           <p className="text-xs text-slate-400 text-center mt-1 mb-6">
-            Ingresa tu código de administrador (el mismo de tus pools o <code className="text-amber-300">NFL2027</code>).
+            Acceso restringido únicamente para el administrador del pool.
           </p>
 
           {errorMsg && (

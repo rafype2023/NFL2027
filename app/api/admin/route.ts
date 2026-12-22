@@ -12,9 +12,8 @@ function isAuthorized(code?: string): boolean {
     process.env.ADMIN_CODE,
     process.env.Admin,
     process.env.FIFACODE,
-    "NFL2027",
   ].filter(Boolean) as string[];
-  return validCodes.includes(trimmed);
+  return validCodes.length > 0 && validCodes.includes(trimmed);
 }
 
 function validateSeeds(seeds: PlayoffSeeds): string | null {
