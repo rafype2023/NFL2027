@@ -10,6 +10,7 @@ import {
   Box,
   CheckCircle2,
   Film,
+  HelpCircle,
   LayoutGrid,
   RotateCcw,
   ShieldCheck,
@@ -30,6 +31,7 @@ import FanReactionToast, { FanReactionState } from "./FanReactionToast";
 import Helmet3D from "./Helmet3D";
 import LombardiTrophy3D from "./LombardiTrophy3D";
 import MatchupCard3D from "./MatchupCard3D";
+import PointsSystemDialog from "./PointsSystemDialog";
 import PromoVideoDialog from "./PromoVideoDialog";
 import SubmissionDialog from "./SubmissionDialog";
 import type { CameraPresetKey } from "./Stadium3DView";
@@ -57,6 +59,7 @@ export default function PlayoffBracketArena({
   const [viewMode, setViewMode] = useState<"3D" | "2D">("3D");
   const [cameraPreset, setCameraPreset] = useState<CameraPresetKey | null>(null);
   const [promoOpen, setPromoOpen] = useState(false);
+  const [pointsOpen, setPointsOpen] = useState(false);
   const [submitOpen, setSubmitOpen] = useState(false);
   const [mobileTab, setMobileTab] = useState<"ALL" | "AFC" | "SB" | "NFC">("ALL");
   const [submittedReceipt, setSubmittedReceipt] = useState<{
@@ -343,6 +346,15 @@ export default function PlayoffBracketArena({
                 <span>Tarjetas 2D</span>
               </button>
             </div>
+
+            <button
+              type="button"
+              onClick={() => setPointsOpen(true)}
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/40 text-emerald-200 text-xs font-black uppercase tracking-wide transition cursor-pointer"
+            >
+              <HelpCircle className="w-3.5 h-3.5 text-emerald-400" />
+              <span>Puntos</span>
+            </button>
 
             <button
               type="button"
@@ -755,6 +767,10 @@ export default function PlayoffBracketArena({
       <FanReactionToast reaction={fanReaction} />
 
       {/* Native <dialog> Modals */}
+      <PointsSystemDialog
+        isOpen={pointsOpen}
+        onClose={() => setPointsOpen(false)}
+      />
       <PromoVideoDialog isOpen={promoOpen} onClose={() => setPromoOpen(false)} />
       <SubmissionDialog
         isOpen={submitOpen}

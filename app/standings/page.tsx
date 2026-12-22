@@ -24,6 +24,7 @@ import {
 } from "@/lib/nflEngine";
 import { DEFAULT_PLAYOFF_SEEDS, NFL_TEAMS, PlayoffSeeds } from "@/lib/nflTeams";
 import Helmet3D from "@/components/Helmet3D";
+import PointsSystemDialog from "@/components/PointsSystemDialog";
 
 interface StandingRow {
   id: string;
@@ -72,6 +73,7 @@ export default function StandingsPage() {
   const [gamesPlayed, setGamesPlayed] = useState(0);
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState("");
+  const [pointsOpen, setPointsOpen] = useState(false);
   const [selectedPlayer, setSelectedPlayer] = useState<StandingRow | null>(null);
 
   const inspectorRef = useRef<HTMLDialogElement>(null);
@@ -199,6 +201,13 @@ export default function StandingsPage() {
               <p className="text-xs text-slate-300 mt-1">
                 Desempate: 1° Menor diferencia contra el marcador oficial del Super Bowl LXI • 2° Acierto del MVP del Super Bowl.
               </p>
+              <button
+                type="button"
+                onClick={() => setPointsOpen(true)}
+                className="mt-2.5 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/50 text-amber-200 text-xs font-black uppercase tracking-wide transition cursor-pointer"
+              >
+                🔍 Ver Gráfica 3D de Puntuación
+              </button>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 w-full lg:w-auto">
@@ -523,6 +532,10 @@ export default function StandingsPage() {
           </div>
         )}
       </dialog>
+      <PointsSystemDialog
+        isOpen={pointsOpen}
+        onClose={() => setPointsOpen(false)}
+      />
     </div>
   );
 }
