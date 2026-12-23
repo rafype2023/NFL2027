@@ -113,7 +113,7 @@ export const NFL_TEAMS: Record<string, NFLTeam> = {
     facemask: "#111827",
     stripeColor: "#FFB612",
     logo: "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-    mvpCandidates: ["T.J. Watt", "George Pickens", "Najee Harris", "Minkah Fitzpatrick"],
+    mvpCandidates: ["Will Howard", "T.J. Watt", "George Pickens", "Minkah Fitzpatrick"],
   },
   CLE: {
     id: "CLE",
@@ -129,7 +129,7 @@ export const NFL_TEAMS: Record<string, NFLTeam> = {
     facemask: "#291805",
     stripeColor: "#311D00",
     logo: "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-    mvpCandidates: ["Myles Garrett", "Jerry Jeudy", "Nick Chubb", "Denzel Ward"],
+    mvpCandidates: ["Shedeur Sanders", "Myles Garrett", "Jerry Jeudy", "Denzel Ward"],
   },
   BAL: {
     id: "BAL",
@@ -323,7 +323,7 @@ export const NFL_TEAMS: Record<string, NFLTeam> = {
     facemask: "#9CA3AF",
     stripeColor: "#A71930",
     logo: "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-    mvpCandidates: ["Malik Nabers", "Dexter Lawrence", "Brian Burns", "Tyrone Tracy Jr."],
+    mvpCandidates: ["Jaxson Dart", "Malik Nabers", "Dexter Lawrence", "Brian Burns"],
   },
   CAR: {
     id: "CAR",
@@ -371,7 +371,7 @@ export const NFL_TEAMS: Record<string, NFLTeam> = {
     facemask: "#111827",
     stripeColor: "#FFC62F",
     logo: "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-    mvpCandidates: ["Justin Jefferson", "J.J. McCarthy", "Jordan Addison", "Jonathan Greenard"],
+    mvpCandidates: ["Kyler Murray", "Justin Jefferson", "Jordan Addison", "Jonathan Greenard"],
   },
   SEA: {
     id: "SEA",
@@ -387,7 +387,7 @@ export const NFL_TEAMS: Record<string, NFLTeam> = {
     facemask: "#002244",
     stripeColor: "#69BE28",
     logo: "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-    mvpCandidates: ["Jaxon Smith-Njigba", "Kenneth Walker III", "Devon Witherspoon"],
+    mvpCandidates: ["Sam Darnold", "Jaxon Smith-Njigba", "Kenneth Walker III", "Devon Witherspoon"],
   },
   PHI: {
     id: "PHI",

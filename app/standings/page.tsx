@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import {
   ArrowLeft,
   Award,
+  BookOpen,
   CheckCircle2,
   Eye,
   RefreshCw,
@@ -170,6 +171,13 @@ export default function StandingsPage() {
           </div>
 
           <div className="flex items-center gap-2">
+            <Link
+              href="/guia"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/45 text-sky-200 text-xs font-black uppercase transition"
+            >
+              <BookOpen className="w-3.5 h-3.5 text-sky-400" />
+              <span>Guía Equipos</span>
+            </Link>
             <button
               type="button"
               onClick={loadStandings}

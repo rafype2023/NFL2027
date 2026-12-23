@@ -7,6 +7,7 @@ import confetti from "canvas-confetti";
 import { motion } from "framer-motion";
 import {
   Award,
+  BookOpen,
   Box,
   CheckCircle2,
   Film,
@@ -346,6 +347,14 @@ export default function PlayoffBracketArena({
                 <span>Tarjetas 2D</span>
               </button>
             </div>
+
+            <Link
+              href="/guia"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/45 text-sky-200 text-xs font-black uppercase tracking-wide transition"
+            >
+              <BookOpen className="w-3.5 h-3.5 text-sky-400" />
+              <span>Guía Equipos</span>
+            </Link>
 
             <button
               type="button"
